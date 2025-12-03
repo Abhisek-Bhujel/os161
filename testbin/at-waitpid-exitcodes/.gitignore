@@ -1,0 +1,2 @@
+# Ignore the compiled executable for each testbin
+at-waitpid-exitcodes
