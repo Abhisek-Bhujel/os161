@@ -1,0 +1,1 @@
+SRCS-y += loadelf.c runprogram.c uio.c
